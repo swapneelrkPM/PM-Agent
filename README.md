@@ -1,5 +1,7 @@
-# PM-Agent
-An AI-powered, end-to-end Product Manager application. Runs any LLM, cloud or local.
+# ⚡ PM Agent
+
+An AI-powered, end-to-end Product Manager application. Runs any LLM — cloud or local.
+
 ## Features
 
 - **8 sequential PM modules** — Market Research → Competitive Analysis → User Personas → Problem Validation → PRD → User Stories → GTM Strategy → Stakeholder Update
